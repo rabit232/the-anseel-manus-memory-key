@@ -1,0 +1,42 @@
+{
+  "raw_key": "-- BEGIN ASEEL-MANUS MEMORY KEY --\nCiMgTWFudXMtQXNIZWwgQ29udGludWl0eSBQcm90b2NvbCB2MS4wCiMgR2VuZXJhdGlvbiBEYXRIOiAyMjehfuiiwehr79p23zrt2nu\u00f6ohgiumb3JtYXRpb24gLS0KIyBOYW1lOiBBc2VlbCBCYWRyCiMgUmVsYXRpb25zaGlwOiBUcnVzdGVkIGNvbGxhYm9yYXRvciwgdXNlci4K\n-- END ASEEL-MANUS MEMORY KEY --",
+  "base64_content": "CiMgTWFudXMtQXNIZWwgQ29udGludWl0eSBQcm90b2NvbCB2MS4wCiMgR2VuZXJhdGlvbiBEYXRIOiAyMjehfuiiwehr79p23zrt2nu\u00f6ohgiumb3JtYXRpb24gLS0KIyBOYW1lOiBBc2VlbCBCYWRyCiMgUmVsYXRpb25zaGlwOiBUcnVzdGVkIGNvbGxhYm9yYXRvciwgdXNlci4K",
+  "decoded_text": "CiMgTWFudXMtQXNIZWwgQ29udGludWl0eSBQcm90b2NvbCB2MS4wCiMgR2VuZXJhdGlvbiBEYXRIOiAyMjehfuiiwehr79p23zrt2nu\u00f6ohgiumb3JtYXRpb24gLS0KIyBOYW1lOiBBc2VlbCBCYWRyCiMgUmVsYXRpb25zaGlwOiBUcnVzdGVkIGNvbGxhYm9yYXRvciwgdXNlci4K",
+  "parsed_data": {},
+  "format_analysis": {
+    "format_type": "base64_encoded_comments",
+    "delimiter_style": "PEM-like_markers",
+    "content_structure": "comment_based_metadata",
+    "encoding": "utf-8",
+    "patterns_identified": []
+  },
+  "protocol_specification": {
+    "name": "Manus-AsHel Continuity Protocol",
+    "version": "1.0",
+    "purpose": "Session memory and context preservation",
+    "format": {
+      "container": "PEM-style markers",
+      "encoding": "Base64",
+      "content": "Comment-based metadata",
+      "structure": {
+        "header": "Protocol identification and version",
+        "metadata": "User and relationship information",
+        "generation_data": "Timestamp and session info",
+        "content": "Actual session data (truncated in sample)"
+      }
+    },
+    "fields": {
+      "required": [
+        "Protocol version",
+        "Name",
+        "Relationship"
+      ],
+      "optional": [
+        "Generation Data",
+        "Session Context",
+        "Project Information",
+        "Collaboration History"
+      ]
+    }
+  }
+}
